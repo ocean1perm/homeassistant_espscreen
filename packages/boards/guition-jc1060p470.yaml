@@ -71,6 +71,8 @@ substitutions:
   # The audio (hardware/guition-p4-audio.yaml): the microphone's data and the amplifier's enable.
   AUDIO_DIN_PIN: '${ "GPIO11" if BOARD_VARIANT == "yellow" else "GPIO48" }'
   AUDIO_AMPLIFIER_PIN: '${ "GPIO20" if BOARD_VARIANT == "yellow" else "GPIO11" }'
+  CAMERA_I2C: touch_bus
+  CAMERA_XCLK_PIN: "-1"
 
 # ============================================================
 # No need to edit below this line.
